@@ -1,0 +1,801 @@
+ID_Evento,Fecha_Hora,Ciudad,Puesto_Control,Tipo_Puesto,Tecnologia,Tipo_Dispositivo,Tipo_Usuario,Guardias_Turno,Supervisores_Turno,Flujo_Personas_Hora,Intentos_Previos_5min,Tiempo_Respuesta_Seg,Resultado_Acceso,Motivo_Denegacion,Nivel_Riesgo
+EVT-VIL-1001,07/10/2026 07:10,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,94,0,60,Denegado,Credencial Inválida,Alto
+EVT-TUN-1001,20/10/2026 19:26,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,4,1,51,3,47,Denegado,Credencial Inválida,Alto
+EVT-VIL-1002,29/10/2026 16:02,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,68,1,45,Permitido,,Bajo
+EVT-BOG-1001,15/10/2026 06:16,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,100,3,107,Denegado,Credencial Inválida,Alto
+EVT-TUN-1002,11/10/2026 18:43,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,1,55,3,61,Denegado,Sin Autorización,Alto
+EVT-BUC-1001,08/10/2026 20:55,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,48,3,83,Permitido,,Alto
+EVT-TUN-1003,29/10/2026 23:27,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,23,2,38,Permitido,,Medio
+EVT-BOG-1002,21/10/2026 04:28,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,68,0,42,Denegado,Usuario Bloqueado,Medio
+EVT-VIL-1003,07/10/2026 15:20,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,77,0,22,Permitido,,Bajo
+EVT-VIL-1004,26/10/2026 12:46,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,53,0,31,Permitido,,Bajo
+EVT-VIL-1005,19/10/2026 14:15,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,1,49,0,28,Permitido,,Bajo
+EVT-VIL-1006,23/10/2026 19:36,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,78,1,55,Permitido,,Medio
+EVT-BOG-1003,11/10/2026 14:58,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,70,2,59,Permitido,,Medio
+EVT-BOG-1004,11/10/2026 17:19,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,0,75,3,81,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1005,24/10/2026 17:05,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,98,0,41,Permitido,,Bajo
+EVT-VIL-1007,21/10/2026 17:18,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,0,72,1,55,Permitido,,Medio
+EVT-BOG-1006,04/10/2026 10:56,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,77,0,35,Permitido,,Bajo
+EVT-BUC-1002,08/10/2026 07:04,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,77,0,43,Permitido,,Bajo
+EVT-BOG-1007,24/10/2026 09:02,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,108,0,60,Permitido,,Medio
+EVT-BUC-1003,03/10/2026 18:58,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,83,2,65,Permitido,,Medio
+EVT-BUC-1004,22/10/2026 06:00,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,0,72,0,36,Permitido,,Bajo
+EVT-VIL-1008,21/10/2026 11:57,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,4,0,48,2,44,Permitido,,Medio
+EVT-TUN-1004,02/10/2026 07:59,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,1,90,0,39,Permitido,,Bajo
+EVT-BOG-1008,24/10/2026 12:37,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,80,3,88,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1009,12/10/2026 17:14,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,1,89,2,64,Permitido,,Medio
+EVT-BOG-1010,30/10/2026 17:33,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,121,4,105,Denegado,Sin Autorización,Alto
+EVT-BOG-1011,06/10/2026 07:34,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,130,3,107,Permitido,,Alto
+EVT-BOG-1012,02/10/2026 18:48,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,93,4,70,Denegado,Sin Autorización,Alto
+EVT-BOG-1013,28/10/2026 12:24,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,1,81,3,71,Denegado,Credencial Inválida,Alto
+EVT-TUN-1005,21/10/2026 09:23,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,110,2,79,Permitido,,Medio
+EVT-TUN-1006,01/10/2026 14:11,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,51,0,43,Permitido,,Bajo
+EVT-BOG-1014,12/10/2026 11:17,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,102,0,55,Denegado,Credencial Inválida,Medio
+EVT-TUN-1007,26/10/2026 09:14,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,4,0,80,0,38,Permitido,,Bajo
+EVT-VIL-1009,22/10/2026 14:43,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,88,1,65,Denegado,Usuario Bloqueado,Medio
+EVT-VIL-1010,29/10/2026 07:15,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,105,1,64,Permitido,,Medio
+EVT-BUC-1005,12/10/2026 08:26,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,1,83,3,76,Denegado,Credencial Inválida,Alto
+EVT-BOG-1015,25/10/2026 10:07,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,39,4,80,Denegado,Sin Autorización,Alto
+EVT-VIL-1011,17/10/2026 07:59,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,45,0,16,Permitido,,Bajo
+EVT-VIL-1012,27/10/2026 09:45,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,77,1,60,Permitido,,Medio
+EVT-VIL-1013,27/10/2026 12:24,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,92,5,116,Denegado,Fuera de Horario,Alto
+EVT-BUC-1006,31/10/2026 15:16,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,60,0,40,Permitido,,Bajo
+EVT-BOG-1016,10/10/2026 15:28,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,48,2,51,Permitido,,Medio
+EVT-BUC-1007,28/10/2026 17:52,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,98,0,53,Denegado,Fuera de Horario,Medio
+EVT-BOG-1017,28/10/2026 15:07,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,92,2,89,Denegado,Sin Autorización,Alto
+EVT-BOG-1018,16/10/2026 14:14,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,55,0,26,Permitido,,Bajo
+EVT-BOG-1019,15/10/2026 07:26,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,109,3,79,Denegado,Sin Autorización,Alto
+EVT-TUN-1008,30/10/2026 09:45,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,100,1,70,Denegado,Credencial Inválida,Alto
+EVT-VIL-1014,30/10/2026 11:49,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,41,0,21,Permitido,,Bajo
+EVT-BUC-1008,15/10/2026 05:51,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,23,0,9,Permitido,,Bajo
+EVT-BUC-1009,30/10/2026 12:06,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,60,1,44,Permitido,,Bajo
+EVT-BOG-1020,19/10/2026 10:02,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,4,1,64,5,88,Denegado,Fuera de Horario,Alto
+EVT-BUC-1010,12/10/2026 16:28,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,82,2,53,Permitido,,Medio
+EVT-BUC-1011,23/10/2026 20:43,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,34,1,52,Permitido,,Medio
+EVT-TUN-1009,20/10/2026 12:52,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,82,0,57,Permitido,,Medio
+EVT-VIL-1015,25/10/2026 08:23,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,51,1,56,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1021,03/10/2026 04:59,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,70,2,65,Permitido,,Medio
+EVT-BOG-1022,05/10/2026 18:57,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,1,73,2,66,Denegado,Fuera de Horario,Medio
+EVT-VIL-1016,19/10/2026 18:02,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,96,0,41,Permitido,,Medio
+EVT-VIL-1017,07/10/2026 07:19,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,107,2,98,Denegado,Credencial Inválida,Alto
+EVT-TUN-1010,21/10/2026 14:45,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,1,42,1,33,Permitido,,Bajo
+EVT-VIL-1018,09/10/2026 05:14,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,30,4,72,Denegado,Sin Autorización,Alto
+EVT-BOG-1023,07/10/2026 06:24,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,0,70,4,108,Denegado,Sin Autorización,Alto
+EVT-BUC-1012,18/10/2026 07:29,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,57,2,52,Denegado,Usuario Bloqueado,Medio
+EVT-BUC-1013,04/10/2026 08:13,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,97,2,85,Denegado,Fuera de Horario,Alto
+EVT-BOG-1024,25/10/2026 23:06,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,21,0,24,Permitido,,Bajo
+EVT-BUC-1014,28/10/2026 14:16,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,87,3,90,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1019,14/10/2026 09:43,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,116,1,77,Permitido,,Medio
+EVT-VIL-1020,18/10/2026 15:19,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,1,61,0,36,Permitido,,Bajo
+EVT-TUN-1011,26/10/2026 18:35,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,78,0,41,Denegado,Credencial Inválida,Alto
+EVT-BOG-1025,09/10/2026 19:08,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,113,3,90,Denegado,Credencial Inválida,Alto
+EVT-BOG-1026,26/10/2026 04:37,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,46,0,47,Permitido,,Bajo
+EVT-BOG-1027,21/10/2026 09:47,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,87,1,62,Permitido,,Alto
+EVT-VIL-1021,02/10/2026 06:56,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,4,1,56,1,40,Permitido,,Bajo
+EVT-VIL-1022,20/10/2026 08:59,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,106,0,66,Permitido,,Medio
+EVT-BOG-1028,28/10/2026 06:21,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,69,0,24,Permitido,,Medio
+EVT-TUN-1012,15/10/2026 13:53,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,0,61,3,76,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1013,28/10/2026 09:52,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,100,3,97,Permitido,,Alto
+EVT-BOG-1029,07/10/2026 07:52,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,117,0,27,Permitido,,Bajo
+EVT-BOG-1030,12/10/2026 08:01,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,0,82,3,87,Denegado,Fuera de Horario,Alto
+EVT-VIL-1023,29/10/2026 09:23,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,1,65,2,56,Permitido,,Medio
+EVT-VIL-1024,08/10/2026 07:07,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,58,0,42,Permitido,,Bajo
+EVT-TUN-1014,15/10/2026 10:10,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,62,2,51,Denegado,Fuera de Horario,Medio
+EVT-BOG-1031,03/10/2026 03:12,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,56,5,120,Denegado,Credencial Inválida,Alto
+EVT-VIL-1025,14/10/2026 08:16,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,102,1,75,Denegado,Sin Autorización,Alto
+EVT-TUN-1015,17/10/2026 10:07,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,56,0,26,Permitido,,Bajo
+EVT-TUN-1016,04/10/2026 13:20,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,76,4,100,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1017,18/10/2026 08:17,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,74,1,58,Denegado,Fuera de Horario,Medio
+EVT-VIL-1026,08/10/2026 06:29,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,0,81,0,34,Permitido,,Bajo
+EVT-VIL-1027,04/10/2026 05:17,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,11,1,32,Permitido,,Bajo
+EVT-VIL-1028,02/10/2026 19:45,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,25,1,42,Permitido,,Bajo
+EVT-VIL-1029,30/10/2026 10:46,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,68,3,77,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1018,06/10/2026 12:30,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,88,1,59,Denegado,Fuera de Horario,Alto
+EVT-BUC-1015,22/10/2026 18:37,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,104,0,36,Permitido,,Bajo
+EVT-TUN-1019,10/10/2026 05:31,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,6,1,20,Permitido,,Bajo
+EVT-TUN-1020,04/10/2026 17:10,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,63,1,52,Denegado,Fuera de Horario,Medio
+EVT-BOG-1032,22/10/2026 12:44,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,59,0,36,Permitido,,Bajo
+EVT-TUN-1021,29/10/2026 06:24,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,24,1,44,Permitido,,Bajo
+EVT-BOG-1033,31/10/2026 10:32,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,70,3,78,Permitido,,Alto
+EVT-BOG-1034,18/10/2026 16:59,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,82,0,40,Denegado,Credencial Inválida,Medio
+EVT-BOG-1035,26/10/2026 11:37,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,92,1,69,Denegado,Credencial Inválida,Medio
+EVT-VIL-1030,12/10/2026 21:40,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,0,53,0,31,Permitido,,Bajo
+EVT-BOG-1036,02/10/2026 09:07,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,132,0,59,Permitido,,Medio
+EVT-BUC-1016,10/10/2026 15:10,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,0,77,0,32,Permitido,,Bajo
+EVT-VIL-1031,30/10/2026 09:21,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,0,60,0,26,Permitido,,Bajo
+EVT-VIL-1032,04/10/2026 17:50,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,78,3,80,Permitido,,Alto
+EVT-BOG-1037,14/10/2026 12:23,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,106,0,47,Permitido,,Bajo
+EVT-TUN-1022,31/10/2026 05:40,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,37,2,62,Permitido,,Medio
+EVT-BOG-1038,16/10/2026 03:16,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,74,0,41,Permitido,,Bajo
+EVT-TUN-1023,15/10/2026 06:11,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,42,4,83,Denegado,Fuera de Horario,Alto
+EVT-VIL-1033,08/10/2026 01:56,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,56,1,40,Permitido,,Bajo
+EVT-TUN-1024,14/10/2026 05:45,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,1,13,2,36,Denegado,Credencial Inválida,Medio
+EVT-BOG-1039,23/10/2026 14:31,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,88,0,61,Denegado,Credencial Inválida,Alto
+EVT-BUC-1017,28/10/2026 12:14,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,101,0,73,Denegado,Credencial Inválida,Alto
+EVT-TUN-1025,25/10/2026 15:15,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,40,0,19,Permitido,,Bajo
+EVT-VIL-1034,30/10/2026 18:53,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,91,4,96,Denegado,Credencial Inválida,Alto
+EVT-VIL-1035,08/10/2026 12:21,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,87,1,66,Denegado,Fuera de Horario,Medio
+EVT-VIL-1036,21/10/2026 15:27,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,42,1,34,Permitido,,Bajo
+EVT-BOG-1040,16/10/2026 15:19,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,101,2,85,Denegado,Credencial Inválida,Alto
+EVT-BOG-1041,13/10/2026 09:32,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,125,0,54,Permitido,,Medio
+EVT-TUN-1026,18/10/2026 07:09,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,1,1,53,2,46,Denegado,Fuera de Horario,Medio
+EVT-BOG-1042,15/10/2026 07:39,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,120,1,65,Denegado,Sin Autorización,Alto
+EVT-BOG-1043,21/10/2026 07:31,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,129,2,85,Denegado,Sin Autorización,Alto
+EVT-VIL-1037,24/10/2026 08:49,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,69,1,57,Permitido,,Medio
+EVT-VIL-1038,26/10/2026 07:59,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,96,0,40,Permitido,,Bajo
+EVT-BUC-1018,25/10/2026 17:32,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,71,0,36,Permitido,,Medio
+EVT-VIL-1039,28/10/2026 15:01,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,50,3,75,Denegado,Sin Autorización,Alto
+EVT-TUN-1027,28/10/2026 04:32,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,46,1,32,Permitido,,Bajo
+EVT-BUC-1019,28/10/2026 08:32,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,2,1,74,1,51,Permitido,,Bajo
+EVT-TUN-1028,13/10/2026 02:40,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,56,4,74,Denegado,Credencial Inválida,Alto
+EVT-BUC-1020,09/10/2026 11:12,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,40,0,29,Permitido,,Bajo
+EVT-BOG-1044,29/10/2026 11:29,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,92,3,83,Denegado,Fuera de Horario,Alto
+EVT-BUC-1021,15/10/2026 17:32,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,4,0,93,5,101,Denegado,Sin Autorización,Alto
+EVT-VIL-1040,13/10/2026 08:12,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,73,3,85,Denegado,Fuera de Horario,Alto
+EVT-VIL-1041,01/10/2026 16:51,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,75,2,65,Permitido,,Medio
+EVT-TUN-1029,25/10/2026 19:25,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,25,0,16,Permitido,,Bajo
+EVT-BUC-1022,07/10/2026 05:21,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,74,0,38,Permitido,,Bajo
+EVT-BUC-1023,09/10/2026 16:38,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,2,0,64,2,67,Permitido,,Medio
+EVT-VIL-1042,24/10/2026 12:01,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,75,0,44,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1045,01/10/2026 11:37,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,96,0,51,Permitido,,Bajo
+EVT-BUC-1024,12/10/2026 10:38,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,70,2,63,Denegado,Sin Autorización,Medio
+EVT-BOG-1046,08/10/2026 16:25,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,46,0,30,Permitido,,Bajo
+EVT-TUN-1030,24/10/2026 13:45,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,28,4,68,Denegado,Sin Autorización,Alto
+EVT-BUC-1025,31/10/2026 16:57,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,59,3,86,Denegado,Fuera de Horario,Alto
+EVT-BOG-1047,11/10/2026 18:49,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,62,3,89,Denegado,Sin Autorización,Alto
+EVT-BOG-1048,19/10/2026 13:14,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,1,112,2,89,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1049,17/10/2026 21:33,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,1,33,3,58,Denegado,Fuera de Horario,Alto
+EVT-VIL-1043,08/10/2026 13:41,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,0,70,2,66,Denegado,Usuario Bloqueado,Medio
+EVT-BUC-1026,03/10/2026 13:54,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,76,1,43,Denegado,Fuera de Horario,Medio
+EVT-BOG-1050,03/10/2026 12:43,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,1,86,0,42,Permitido,,Bajo
+EVT-BUC-1027,01/10/2026 05:48,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,70,3,82,Denegado,Fuera de Horario,Alto
+EVT-VIL-1044,27/10/2026 15:39,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,65,3,92,Denegado,Credencial Inválida,Alto
+EVT-BUC-1028,05/10/2026 12:10,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,77,1,51,Permitido,,Bajo
+EVT-BOG-1051,10/10/2026 10:02,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,4,0,72,0,28,Permitido,,Bajo
+EVT-VIL-1045,07/10/2026 18:58,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,84,1,50,Denegado,Fuera de Horario,Medio
+EVT-VIL-1046,26/10/2026 08:05,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,119,0,43,Permitido,,Bajo
+EVT-TUN-1031,09/10/2026 12:08,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,85,4,99,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1032,28/10/2026 14:05,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,1,38,5,83,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1029,07/10/2026 16:08,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,88,0,35,Permitido,,Bajo
+EVT-VIL-1047,09/10/2026 10:38,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,0,52,1,43,Permitido,,Bajo
+EVT-VIL-1048,08/10/2026 17:30,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,87,0,40,Permitido,,Bajo
+EVT-BOG-1052,12/10/2026 15:31,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,69,2,64,Permitido,,Medio
+EVT-BOG-1053,02/10/2026 05:40,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,70,0,30,Permitido,,Medio
+EVT-BOG-1054,01/10/2026 04:49,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,59,2,49,Permitido,,Medio
+EVT-BUC-1030,16/10/2026 13:11,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,1,0,85,0,47,Denegado,Fuera de Horario,Alto
+EVT-BUC-1031,23/10/2026 08:07,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,0,83,0,52,Permitido,,Medio
+EVT-BUC-1032,23/10/2026 07:07,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,101,0,63,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1033,30/10/2026 12:49,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,35,0,29,Permitido,,Bajo
+EVT-BOG-1055,24/10/2026 08:27,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,107,1,66,Permitido,,Medio
+EVT-BOG-1056,05/10/2026 12:19,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,124,0,71,Permitido,,Alto
+EVT-BOG-1057,03/10/2026 11:46,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,1,35,1,36,Permitido,,Bajo
+EVT-BUC-1033,12/10/2026 12:58,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,1,66,3,67,Permitido,,Alto
+EVT-VIL-1049,08/10/2026 09:06,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,0,68,3,70,Denegado,Credencial Inválida,Alto
+EVT-BOG-1058,22/10/2026 14:10,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,68,3,84,Denegado,Sin Autorización,Alto
+EVT-VIL-1050,27/10/2026 07:19,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,81,4,112,Denegado,Fuera de Horario,Alto
+EVT-BOG-1059,03/10/2026 14:15,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,63,0,35,Permitido,,Bajo
+EVT-BUC-1034,01/10/2026 10:03,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,1,47,0,17,Permitido,,Bajo
+EVT-TUN-1034,03/10/2026 17:05,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,22,1,12,Permitido,,Bajo
+EVT-VIL-1051,05/10/2026 11:57,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,47,3,62,Denegado,Credencial Inválida,Alto
+EVT-BUC-1035,15/10/2026 20:21,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,31,5,83,Permitido,,Alto
+EVT-TUN-1035,14/10/2026 13:25,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,55,0,22,Permitido,,Bajo
+EVT-VIL-1052,03/10/2026 07:02,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,0,59,0,43,Permitido,,Bajo
+EVT-BOG-1060,01/10/2026 17:40,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,99,0,49,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1061,05/10/2026 08:59,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,1,73,2,61,Denegado,Sin Autorización,Medio
+EVT-VIL-1053,26/10/2026 08:41,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,52,1,39,Permitido,,Bajo
+EVT-BUC-1036,23/10/2026 03:13,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,72,0,60,Permitido,,Medio
+EVT-BOG-1062,31/10/2026 12:10,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,1,77,1,53,Permitido,,Medio
+EVT-BUC-1037,14/10/2026 12:17,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,77,2,51,Denegado,Credencial Inválida,Medio
+EVT-BOG-1063,07/10/2026 09:53,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,0,133,2,90,Denegado,Sin Autorización,Alto
+EVT-VIL-1054,27/10/2026 18:11,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,101,0,52,Permitido,,Medio
+EVT-BOG-1064,09/10/2026 06:22,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,0,91,3,85,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1055,15/10/2026 08:11,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,77,1,50,Permitido,,Bajo
+EVT-BOG-1065,15/10/2026 08:12,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,116,2,71,Denegado,Usuario Bloqueado,Medio
+EVT-BUC-1038,26/10/2026 05:24,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,63,2,76,Permitido,,Medio
+EVT-BOG-1066,10/10/2026 11:44,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,75,0,31,Denegado,Credencial Inválida,Alto
+EVT-TUN-1036,28/10/2026 14:50,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,31,0,19,Permitido,,Bajo
+EVT-VIL-1056,13/10/2026 11:57,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,1,82,2,59,Denegado,Fuera de Horario,Medio
+EVT-VIL-1057,19/10/2026 06:18,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,4,1,72,0,32,Permitido,,Bajo
+EVT-VIL-1058,31/10/2026 09:54,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,1,68,3,85,Denegado,Fuera de Horario,Alto
+EVT-BOG-1067,07/10/2026 00:45,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,87,2,76,Permitido,,Alto
+EVT-VIL-1059,17/10/2026 17:35,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,77,3,84,Permitido,,Alto
+EVT-BOG-1068,20/10/2026 05:44,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,0,96,0,46,Permitido,,Bajo
+EVT-BOG-1069,29/10/2026 12:07,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,120,0,64,Permitido,,Medio
+EVT-BOG-1070,04/10/2026 21:28,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,71,1,62,Denegado,Fuera de Horario,Medio
+EVT-VIL-1060,30/10/2026 12:54,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,93,0,37,Permitido,,Bajo
+EVT-BOG-1071,05/10/2026 18:52,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,113,2,91,Denegado,Sin Autorización,Alto
+EVT-BUC-1039,23/10/2026 07:54,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,0,88,3,95,Denegado,Credencial Inválida,Alto
+EVT-TUN-1037,07/10/2026 15:31,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,67,0,38,Permitido,,Medio
+EVT-BOG-1072,13/10/2026 12:50,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,84,2,80,Denegado,Credencial Inválida,Alto
+EVT-VIL-1061,15/10/2026 15:43,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,58,0,34,Permitido,,Bajo
+EVT-BUC-1040,11/10/2026 05:17,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,32,0,17,Permitido,,Bajo
+EVT-TUN-1038,29/10/2026 06:05,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,1,52,5,82,Denegado,Sin Autorización,Alto
+EVT-BOG-1073,04/10/2026 06:17,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,68,5,106,Denegado,Sin Autorización,Alto
+EVT-BUC-1041,13/10/2026 14:18,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,64,1,47,Permitido,,Bajo
+EVT-BOG-1074,07/10/2026 17:21,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,70,4,80,Denegado,Sin Autorización,Alto
+EVT-BOG-1075,27/10/2026 15:36,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,69,1,57,Permitido,,Medio
+EVT-TUN-1039,19/10/2026 03:31,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,62,0,27,Permitido,,Bajo
+EVT-VIL-1062,22/10/2026 17:55,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,49,0,30,Permitido,,Bajo
+EVT-BUC-1042,28/10/2026 09:40,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,99,4,100,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1040,02/10/2026 09:58,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,1,1,83,0,39,Permitido,,Bajo
+EVT-BOG-1076,10/10/2026 06:02,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,0,41,1,46,Permitido,,Bajo
+EVT-VIL-1063,13/10/2026 15:27,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,87,1,35,Permitido,,Bajo
+EVT-VIL-1064,30/10/2026 07:09,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,89,2,73,Permitido,,Medio
+EVT-BOG-1077,25/10/2026 12:50,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,1,57,1,33,Permitido,,Bajo
+EVT-TUN-1041,21/10/2026 17:34,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,75,0,29,Permitido,,Bajo
+EVT-BOG-1078,06/10/2026 05:28,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,41,0,20,Permitido,,Bajo
+EVT-BOG-1079,28/10/2026 12:53,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,64,1,29,Permitido,,Bajo
+EVT-TUN-1042,28/10/2026 07:14,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,95,2,86,Denegado,Sin Autorización,Alto
+EVT-VIL-1065,12/10/2026 08:32,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,1,105,1,41,Permitido,,Bajo
+EVT-TUN-1043,12/10/2026 11:06,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,1,0,37,2,53,Permitido,,Medio
+EVT-VIL-1066,20/10/2026 09:11,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,60,0,35,Permitido,,Bajo
+EVT-BUC-1043,30/10/2026 13:48,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,92,3,81,Denegado,Credencial Inválida,Alto
+EVT-BOG-1080,30/10/2026 11:29,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,51,1,44,Permitido,,Bajo
+EVT-VIL-1067,11/10/2026 12:20,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,16,0,18,Permitido,,Bajo
+EVT-BOG-1081,26/10/2026 15:30,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,94,1,54,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1082,23/10/2026 12:57,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,107,3,94,Denegado,Fuera de Horario,Alto
+EVT-TUN-1044,28/10/2026 12:23,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,79,3,88,Denegado,Sin Autorización,Alto
+EVT-TUN-1045,25/10/2026 12:19,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,0,33,0,11,Permitido,,Bajo
+EVT-TUN-1046,07/10/2026 09:36,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,98,2,80,Denegado,Fuera de Horario,Alto
+EVT-VIL-1068,30/10/2026 08:03,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,98,0,53,Permitido,,Medio
+EVT-VIL-1069,01/10/2026 18:27,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,1,62,0,21,Permitido,,Bajo
+EVT-VIL-1070,01/10/2026 13:43,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,103,1,74,Permitido,,Medio
+EVT-BOG-1083,25/10/2026 07:19,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,82,2,74,Permitido,,Medio
+EVT-BUC-1044,27/10/2026 11:59,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,82,2,60,Permitido,,Medio
+EVT-BOG-1084,30/10/2026 08:23,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,82,0,43,Permitido,,Alto
+EVT-VIL-1071,25/10/2026 18:49,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,73,0,58,Denegado,Sin Autorización,Medio
+EVT-BOG-1085,20/10/2026 00:48,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,54,1,43,Permitido,,Bajo
+EVT-BUC-1045,13/10/2026 07:50,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,98,0,50,Permitido,,Medio
+EVT-TUN-1047,09/10/2026 09:31,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,90,0,32,Permitido,,Bajo
+EVT-BUC-1046,03/10/2026 11:40,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,39,0,41,Permitido,,Bajo
+EVT-BOG-1086,07/10/2026 17:35,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,83,1,52,Permitido,,Medio
+EVT-VIL-1072,06/10/2026 05:57,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,2,1,30,0,19,Permitido,,Bajo
+EVT-BUC-1047,08/10/2026 16:52,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,81,1,45,Permitido,,Bajo
+EVT-TUN-1048,27/10/2026 04:33,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,1,23,0,14,Permitido,,Bajo
+EVT-BOG-1087,09/10/2026 17:35,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,115,0,42,Permitido,,Bajo
+EVT-TUN-1049,30/10/2026 04:01,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,60,2,58,Permitido,,Medio
+EVT-BUC-1048,05/10/2026 01:14,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,4,0,70,0,16,Permitido,,Bajo
+EVT-TUN-1050,01/10/2026 14:33,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,1,48,1,51,Permitido,,Bajo
+EVT-TUN-1051,19/10/2026 23:35,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,55,0,40,Permitido,,Bajo
+EVT-BOG-1088,10/10/2026 18:05,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,105,0,54,Permitido,,Medio
+EVT-BOG-1089,12/10/2026 12:38,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,1,84,0,33,Permitido,,Bajo
+EVT-BOG-1090,24/10/2026 18:41,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,4,1,69,0,25,Permitido,,Bajo
+EVT-BUC-1049,15/10/2026 00:50,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,24,1,44,Permitido,,Bajo
+EVT-BUC-1050,27/10/2026 20:50,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,22,4,68,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1051,22/10/2026 11:57,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,50,0,35,Permitido,,Bajo
+EVT-VIL-1073,24/10/2026 15:53,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,53,1,39,Permitido,,Bajo
+EVT-TUN-1052,09/10/2026 17:11,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,82,2,72,Denegado,Fuera de Horario,Medio
+EVT-TUN-1053,20/10/2026 14:02,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,80,1,65,Denegado,Fuera de Horario,Alto
+EVT-TUN-1054,17/10/2026 12:44,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,2,0,53,2,65,Permitido,,Medio
+EVT-TUN-1055,30/10/2026 11:17,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,85,0,26,Permitido,,Bajo
+EVT-BUC-1052,17/10/2026 17:39,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,57,4,75,Denegado,Credencial Inválida,Alto
+EVT-BOG-1091,26/10/2026 07:20,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,104,0,36,Permitido,,Bajo
+EVT-BOG-1092,20/10/2026 19:14,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,98,0,23,Permitido,,Bajo
+EVT-VIL-1074,12/10/2026 14:32,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,70,3,79,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1093,30/10/2026 07:34,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,112,1,66,Permitido,,Medio
+EVT-TUN-1056,07/10/2026 15:25,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,0,55,1,47,Permitido,,Bajo
+EVT-TUN-1057,02/10/2026 12:07,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,47,2,55,Permitido,,Medio
+EVT-VIL-1075,03/10/2026 14:35,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,60,1,46,Permitido,,Bajo
+EVT-VIL-1076,17/10/2026 15:47,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,55,0,49,Permitido,,Bajo
+EVT-TUN-1058,05/10/2026 05:29,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,49,1,45,Permitido,,Bajo
+EVT-VIL-1077,17/10/2026 11:22,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,27,0,28,Permitido,,Bajo
+EVT-VIL-1078,24/10/2026 18:41,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,66,2,68,Permitido,,Medio
+EVT-VIL-1079,17/10/2026 08:43,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,51,5,109,Denegado,Fuera de Horario,Alto
+EVT-VIL-1080,27/10/2026 12:13,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,1,1,81,0,32,Permitido,,Bajo
+EVT-VIL-1081,17/10/2026 09:13,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,32,1,24,Permitido,,Bajo
+EVT-BOG-1094,02/10/2026 10:01,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,83,0,61,Denegado,Sin Autorización,Medio
+EVT-BOG-1095,02/10/2026 12:54,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,115,0,74,Permitido,,Alto
+EVT-BUC-1053,28/10/2026 12:36,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,85,4,84,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1096,22/10/2026 07:04,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,81,0,43,Denegado,Fuera de Horario,Medio
+EVT-TUN-1059,23/10/2026 14:37,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,16,1,40,Permitido,,Bajo
+EVT-VIL-1082,05/10/2026 05:44,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,38,2,62,Permitido,,Medio
+EVT-VIL-1083,01/10/2026 06:40,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,36,3,88,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1060,01/10/2026 00:53,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,14,1,21,Permitido,,Bajo
+EVT-VIL-1084,19/10/2026 06:59,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,0,80,1,40,Permitido,,Bajo
+EVT-BOG-1097,30/10/2026 11:46,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,55,1,44,Permitido,,Bajo
+EVT-BOG-1098,02/10/2026 13:13,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,68,5,101,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1061,21/10/2026 16:55,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,1,37,1,8,Permitido,,Bajo
+EVT-VIL-1085,12/10/2026 06:38,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,92,1,49,Permitido,,Bajo
+EVT-BOG-1099,26/10/2026 17:24,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,119,0,62,Permitido,,Medio
+EVT-TUN-1062,06/10/2026 15:19,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,37,0,22,Permitido,,Bajo
+EVT-VIL-1086,23/10/2026 09:01,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,4,0,62,1,47,Permitido,,Bajo
+EVT-TUN-1063,04/10/2026 18:38,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,34,4,87,Denegado,Fuera de Horario,Alto
+EVT-TUN-1064,23/10/2026 22:05,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,33,3,59,Denegado,Credencial Inválida,Alto
+EVT-BUC-1054,11/10/2026 07:16,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,79,5,109,Denegado,Fuera de Horario,Alto
+EVT-VIL-1087,24/10/2026 09:58,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,51,1,30,Permitido,,Bajo
+EVT-BUC-1055,27/10/2026 18:24,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,82,2,66,Permitido,,Medio
+EVT-BOG-1100,17/10/2026 15:56,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,47,3,74,Denegado,Credencial Inválida,Alto
+EVT-BOG-1101,31/10/2026 04:27,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,22,1,41,Permitido,,Bajo
+EVT-VIL-1088,06/10/2026 16:01,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,54,0,13,Permitido,,Bajo
+EVT-TUN-1065,24/10/2026 17:34,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,70,1,43,Permitido,,Bajo
+EVT-VIL-1089,05/10/2026 15:36,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,77,3,86,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1102,20/10/2026 16:04,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,70,0,36,Permitido,,Bajo
+EVT-VIL-1090,02/10/2026 17:00,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,95,4,97,Denegado,Sin Autorización,Alto
+EVT-BUC-1056,06/10/2026 07:39,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,113,0,42,Permitido,,Bajo
+EVT-TUN-1066,22/10/2026 07:11,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,64,2,73,Denegado,Sin Autorización,Medio
+EVT-TUN-1067,11/10/2026 13:55,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,20,1,30,Permitido,,Bajo
+EVT-BOG-1103,31/10/2026 18:35,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,57,2,66,Denegado,Credencial Inválida,Medio
+EVT-VIL-1091,16/10/2026 08:44,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,64,1,39,Permitido,,Bajo
+EVT-TUN-1068,16/10/2026 12:22,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,2,1,67,4,97,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1104,01/10/2026 14:46,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,99,1,72,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1092,09/10/2026 10:30,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,0,52,0,48,Permitido,,Bajo
+EVT-TUN-1069,28/10/2026 14:10,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,4,1,57,1,25,Permitido,,Bajo
+EVT-BUC-1057,27/10/2026 18:09,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,4,0,84,0,17,Permitido,,Bajo
+EVT-TUN-1070,06/10/2026 13:02,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,49,0,42,Permitido,,Bajo
+EVT-TUN-1071,16/10/2026 12:53,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,76,0,34,Denegado,Credencial Inválida,Alto
+EVT-BUC-1058,29/10/2026 10:13,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,52,3,80,Denegado,Sin Autorización,Alto
+EVT-VIL-1093,03/10/2026 12:15,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,26,1,37,Permitido,,Bajo
+EVT-BOG-1105,20/10/2026 09:09,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,133,1,77,Permitido,,Medio
+EVT-BUC-1059,28/10/2026 09:28,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,0,89,0,39,Permitido,,Bajo
+EVT-VIL-1094,27/10/2026 12:09,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,93,0,51,Permitido,,Medio
+EVT-TUN-1072,04/10/2026 05:11,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,1,12,4,67,Permitido,,Alto
+EVT-BOG-1106,19/10/2026 07:29,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,93,1,62,Permitido,,Medio
+EVT-BOG-1107,26/10/2026 12:40,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,71,4,82,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1073,03/10/2026 10:00,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,50,0,41,Permitido,,Bajo
+EVT-BUC-1060,31/10/2026 08:04,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,73,0,45,Permitido,,Medio
+EVT-TUN-1074,19/10/2026 15:19,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,2,1,53,3,74,Denegado,Fuera de Horario,Alto
+EVT-VIL-1095,20/10/2026 14:07,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,40,2,63,Permitido,,Medio
+EVT-BUC-1061,07/10/2026 06:42,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,66,0,46,Permitido,,Bajo
+EVT-VIL-1096,20/10/2026 17:11,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,83,0,52,Permitido,,Medio
+EVT-BOG-1108,09/10/2026 11:00,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,102,2,74,Permitido,,Medio
+EVT-BOG-1109,01/10/2026 15:56,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,108,1,63,Permitido,,Medio
+EVT-BOG-1110,08/10/2026 12:53,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,110,1,66,Permitido,,Medio
+EVT-BOG-1111,07/10/2026 23:19,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,72,0,48,Permitido,,Bajo
+EVT-BUC-1062,18/10/2026 15:27,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,0,18,0,8,Permitido,,Bajo
+EVT-TUN-1075,08/10/2026 14:56,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,78,5,122,Denegado,Sin Autorización,Alto
+EVT-TUN-1076,01/10/2026 16:42,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,36,0,21,Permitido,,Bajo
+EVT-VIL-1097,11/10/2026 06:36,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,56,1,57,Permitido,,Medio
+EVT-BUC-1063,28/10/2026 07:46,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,102,3,91,Denegado,Sin Autorización,Alto
+EVT-BUC-1064,25/10/2026 14:36,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,69,0,40,Permitido,,Medio
+EVT-TUN-1077,25/10/2026 11:11,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,1,31,0,23,Permitido,,Bajo
+EVT-VIL-1098,18/10/2026 15:36,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,0,29,1,35,Permitido,,Bajo
+EVT-VIL-1099,23/10/2026 06:48,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,1,1,45,1,42,Permitido,,Bajo
+EVT-VIL-1100,31/10/2026 12:48,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,1,65,1,27,Permitido,,Bajo
+EVT-VIL-1101,30/10/2026 09:55,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,1,98,0,26,Permitido,,Bajo
+EVT-BOG-1112,10/10/2026 10:43,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,71,1,38,Permitido,,Bajo
+EVT-BUC-1065,03/10/2026 13:55,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,1,69,1,38,Permitido,,Bajo
+EVT-BOG-1113,07/10/2026 11:27,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,91,1,61,Denegado,Sin Autorización,Alto
+EVT-VIL-1102,28/10/2026 12:46,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,2,1,59,0,26,Denegado,Sin Autorización,Bajo
+EVT-BOG-1114,16/10/2026 11:14,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,2,0,62,1,44,Permitido,,Bajo
+EVT-VIL-1103,26/10/2026 09:05,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,101,4,117,Denegado,Credencial Inválida,Alto
+EVT-VIL-1104,16/10/2026 16:43,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,1,27,1,30,Permitido,,Bajo
+EVT-BOG-1115,25/10/2026 01:58,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,4,0,27,2,44,Denegado,Fuera de Horario,Medio
+EVT-BOG-1116,20/10/2026 12:19,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,1,76,1,38,Permitido,,Bajo
+EVT-TUN-1078,28/10/2026 12:49,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,56,3,80,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1066,17/10/2026 14:13,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,1,42,4,93,Permitido,,Alto
+EVT-BOG-1117,02/10/2026 12:01,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,127,0,61,Permitido,,Medio
+EVT-BOG-1118,01/10/2026 17:08,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,108,1,68,Permitido,,Medio
+EVT-BUC-1067,16/10/2026 19:36,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,34,0,10,Permitido,,Bajo
+EVT-BOG-1119,30/10/2026 08:19,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,1,132,0,56,Permitido,,Medio
+EVT-VIL-1105,12/10/2026 07:25,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,106,0,48,Permitido,,Bajo
+EVT-BUC-1068,05/10/2026 10:28,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,87,2,73,Denegado,Usuario Bloqueado,Medio
+EVT-VIL-1106,05/10/2026 08:00,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,94,0,38,Denegado,Sin Autorización,Medio
+EVT-TUN-1079,27/10/2026 13:54,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,82,1,43,Permitido,,Bajo
+EVT-BOG-1120,23/10/2026 18:34,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,76,1,66,Permitido,,Medio
+EVT-BOG-1121,09/10/2026 06:05,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,70,0,34,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1122,09/10/2026 06:36,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,1,58,3,84,Denegado,Credencial Inválida,Alto
+EVT-TUN-1080,03/10/2026 07:52,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,61,3,72,Denegado,Fuera de Horario,Alto
+EVT-VIL-1107,19/10/2026 15:58,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,84,1,64,Permitido,,Alto
+EVT-VIL-1108,16/10/2026 12:04,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,95,0,41,Permitido,,Bajo
+EVT-TUN-1081,16/10/2026 06:32,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,1,43,0,8,Permitido,,Bajo
+EVT-BOG-1123,03/10/2026 18:48,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,1,0,74,2,67,Permitido,,Medio
+EVT-VIL-1109,20/10/2026 16:50,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,37,0,22,Permitido,,Bajo
+EVT-BUC-1069,24/10/2026 02:13,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,0,24,2,53,Denegado,Sin Autorización,Medio
+EVT-BOG-1124,22/10/2026 13:11,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,1,117,3,95,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1070,24/10/2026 16:41,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,59,0,35,Permitido,,Bajo
+EVT-TUN-1082,01/10/2026 09:19,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,98,3,76,Denegado,Fuera de Horario,Alto
+EVT-TUN-1083,24/10/2026 05:52,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,32,0,27,Permitido,,Bajo
+EVT-BOG-1125,20/10/2026 05:49,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,82,4,100,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1071,11/10/2026 06:23,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,69,0,30,Permitido,,Bajo
+EVT-VIL-1110,17/10/2026 17:58,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,50,1,43,Permitido,,Bajo
+EVT-TUN-1084,08/10/2026 18:42,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,77,0,46,Permitido,,Bajo
+EVT-VIL-1111,04/10/2026 06:33,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,27,3,53,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1126,06/10/2026 07:24,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,101,1,58,Permitido,,Medio
+EVT-BOG-1127,08/10/2026 06:49,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,94,0,37,Permitido,,Bajo
+EVT-BUC-1072,20/10/2026 07:28,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,74,1,65,Permitido,,Medio
+EVT-BUC-1073,30/10/2026 17:56,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,78,0,42,Denegado,Sin Autorización,Alto
+EVT-VIL-1112,03/10/2026 08:38,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,54,1,47,Permitido,,Bajo
+EVT-VIL-1113,16/10/2026 08:30,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,1,67,3,77,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1085,30/10/2026 07:55,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,1,63,0,17,Permitido,,Bajo
+EVT-BOG-1128,25/10/2026 13:46,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,98,0,47,Permitido,,Medio
+EVT-VIL-1114,03/10/2026 09:42,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,0,64,0,33,Permitido,,Bajo
+EVT-TUN-1086,25/10/2026 15:49,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,50,1,46,Permitido,,Bajo
+EVT-BOG-1129,29/10/2026 07:22,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,137,0,62,Permitido,,Medio
+EVT-BUC-1074,18/10/2026 16:43,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,0,24,0,12,Permitido,,Bajo
+EVT-VIL-1115,14/10/2026 13:37,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,91,0,41,Permitido,,Medio
+EVT-BOG-1130,18/10/2026 06:19,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,61,1,50,Denegado,Credencial Inválida,Bajo
+EVT-BOG-1131,02/10/2026 10:22,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,104,5,120,Denegado,Credencial Inválida,Alto
+EVT-TUN-1087,22/10/2026 17:44,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,76,0,19,Denegado,Usuario Bloqueado,Bajo
+EVT-BOG-1132,03/10/2026 18:51,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,100,1,74,Permitido,,Medio
+EVT-TUN-1088,16/10/2026 11:15,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,4,0,75,2,31,Permitido,,Medio
+EVT-VIL-1116,29/10/2026 11:49,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,73,2,69,Permitido,,Medio
+EVT-BUC-1075,09/10/2026 18:41,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,0,102,0,54,Permitido,,Medio
+EVT-BOG-1133,04/10/2026 12:59,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,89,1,51,Permitido,,Bajo
+EVT-VIL-1117,01/10/2026 03:54,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,66,3,59,Denegado,Credencial Inválida,Alto
+EVT-TUN-1089,04/10/2026 18:07,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,58,0,20,Denegado,Credencial Inválida,Bajo
+EVT-VIL-1118,01/10/2026 07:49,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,105,1,52,Permitido,,Medio
+EVT-VIL-1119,14/10/2026 12:20,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,0,55,0,25,Permitido,,Bajo
+EVT-BUC-1076,21/10/2026 06:00,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,81,0,35,Permitido,,Bajo
+EVT-BOG-1134,16/10/2026 03:54,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,38,0,41,Permitido,,Bajo
+EVT-TUN-1090,20/10/2026 08:07,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,94,2,72,Permitido,,Medio
+EVT-BOG-1135,24/10/2026 16:28,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,1,84,0,17,Permitido,,Bajo
+EVT-TUN-1091,08/10/2026 08:31,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,79,1,59,Denegado,Fuera de Horario,Medio
+EVT-VIL-1120,07/10/2026 07:37,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,61,1,41,Permitido,,Bajo
+EVT-BOG-1136,03/10/2026 07:04,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,103,1,57,Denegado,Sin Autorización,Medio
+EVT-BUC-1077,17/10/2026 11:46,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,10,2,38,Permitido,,Medio
+EVT-TUN-1092,01/10/2026 20:21,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,1,43,0,25,Denegado,Sin Autorización,Bajo
+EVT-BOG-1137,16/10/2026 10:46,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,2,1,66,4,85,Permitido,,Alto
+EVT-BOG-1138,12/10/2026 12:33,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,79,1,53,Permitido,,Medio
+EVT-BUC-1078,27/10/2026 17:00,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,95,1,50,Permitido,,Bajo
+EVT-BOG-1139,19/10/2026 12:54,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,111,3,79,Denegado,Credencial Inválida,Alto
+EVT-TUN-1093,22/10/2026 07:54,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,51,0,31,Permitido,,Bajo
+EVT-TUN-1094,23/10/2026 08:25,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,65,0,30,Permitido,,Medio
+EVT-VIL-1121,22/10/2026 08:42,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,105,2,72,Denegado,Usuario Bloqueado,Medio
+EVT-VIL-1122,14/10/2026 09:09,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,95,1,46,Permitido,,Bajo
+EVT-TUN-1095,30/10/2026 10:29,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,0,40,3,69,Denegado,Sin Autorización,Alto
+EVT-VIL-1123,06/10/2026 16:49,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,30,5,98,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1140,06/10/2026 08:17,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,1,87,0,35,Permitido,,Bajo
+EVT-BUC-1079,13/10/2026 11:16,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,85,0,49,Permitido,,Bajo
+EVT-BOG-1141,19/10/2026 13:25,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,103,0,33,Permitido,,Medio
+EVT-TUN-1096,22/10/2026 09:07,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,71,0,38,Permitido,,Bajo
+EVT-BOG-1142,08/10/2026 17:46,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,76,2,83,Denegado,Credencial Inválida,Alto
+EVT-BOG-1143,27/10/2026 12:39,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,99,2,73,Denegado,Sin Autorización,Medio
+EVT-VIL-1124,27/10/2026 08:48,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,93,1,57,Permitido,,Medio
+EVT-BOG-1144,02/10/2026 14:11,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,68,0,33,Permitido,,Medio
+EVT-BOG-1145,21/10/2026 12:26,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,109,0,62,Permitido,,Medio
+EVT-BOG-1146,30/10/2026 12:07,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,95,0,60,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1097,01/10/2026 11:24,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,2,0,41,2,52,Permitido,,Medio
+EVT-BOG-1147,28/10/2026 11:45,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,68,0,23,Permitido,,Bajo
+EVT-BOG-1148,15/10/2026 15:03,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,104,2,89,Denegado,Sin Autorización,Alto
+EVT-BOG-1149,01/10/2026 06:32,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,53,1,50,Denegado,Sin Autorización,Bajo
+EVT-VIL-1125,05/10/2026 08:00,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,0,106,2,57,Permitido,,Medio
+EVT-BOG-1150,28/10/2026 05:18,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,78,1,50,Permitido,,Bajo
+EVT-VIL-1126,29/10/2026 15:30,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,49,1,40,Denegado,Sin Autorización,Bajo
+EVT-VIL-1127,16/10/2026 08:15,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,82,1,58,Permitido,,Medio
+EVT-VIL-1128,19/10/2026 18:13,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,89,2,73,Permitido,,Medio
+EVT-BOG-1151,04/10/2026 12:52,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,53,1,42,Permitido,,Bajo
+EVT-TUN-1098,03/10/2026 16:47,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,19,1,36,Permitido,,Bajo
+EVT-BOG-1152,17/10/2026 20:04,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,18,1,32,Permitido,,Bajo
+EVT-BOG-1153,17/10/2026 17:40,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,1,70,0,52,Permitido,,Medio
+EVT-TUN-1099,12/10/2026 17:25,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,1,94,1,57,Permitido,,Medio
+EVT-VIL-1129,28/10/2026 09:27,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,94,5,118,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1080,30/10/2026 12:01,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,84,0,53,Permitido,,Medio
+EVT-BOG-1154,29/10/2026 07:49,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,76,0,35,Denegado,Sin Autorización,Alto
+EVT-BOG-1155,14/10/2026 07:05,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,76,0,36,Permitido,,Bajo
+EVT-BOG-1156,21/10/2026 11:08,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,101,1,57,Permitido,,Medio
+EVT-VIL-1130,06/10/2026 12:32,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,0,104,0,52,Permitido,,Medio
+EVT-TUN-1100,03/10/2026 08:40,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,80,1,44,Permitido,,Bajo
+EVT-BOG-1157,28/10/2026 12:24,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,108,0,62,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1081,09/10/2026 17:47,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,77,0,46,Permitido,,Medio
+EVT-VIL-1131,05/10/2026 12:12,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,50,2,58,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1158,24/10/2026 15:08,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,86,0,39,Permitido,,Bajo
+EVT-BOG-1159,29/10/2026 16:52,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,98,5,112,Permitido,,Alto
+EVT-VIL-1132,17/10/2026 21:12,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,50,0,12,Permitido,,Bajo
+EVT-BOG-1160,14/10/2026 13:30,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,69,1,66,Permitido,,Medio
+EVT-TUN-1101,21/10/2026 16:40,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,0,66,0,40,Permitido,,Bajo
+EVT-BUC-1082,31/10/2026 19:10,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,70,0,30,Permitido,,Bajo
+EVT-BOG-1161,03/10/2026 19:03,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,54,5,110,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1102,28/10/2026 06:33,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,27,3,48,Denegado,Sin Autorización,Alto
+EVT-BUC-1083,01/10/2026 09:37,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,78,0,48,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1084,20/10/2026 08:45,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,1,78,1,54,Permitido,,Medio
+EVT-VIL-1133,31/10/2026 05:03,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,26,1,35,Permitido,,Bajo
+EVT-TUN-1103,29/10/2026 13:37,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,0,56,0,26,Permitido,,Bajo
+EVT-BOG-1162,21/10/2026 15:18,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,0,100,0,52,Permitido,,Medio
+EVT-BUC-1085,23/10/2026 17:05,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,0,75,3,78,Denegado,Sin Autorización,Alto
+EVT-BOG-1163,01/10/2026 06:33,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,93,5,106,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1134,03/10/2026 17:17,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,1,76,5,91,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1104,18/10/2026 13:12,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,1,25,2,43,Denegado,Fuera de Horario,Medio
+EVT-BOG-1164,25/10/2026 14:40,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,47,1,30,Permitido,,Bajo
+EVT-BUC-1086,10/10/2026 18:22,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,49,0,25,Permitido,,Bajo
+EVT-BUC-1087,31/10/2026 13:18,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,78,0,33,Permitido,,Bajo
+EVT-TUN-1105,22/10/2026 08:44,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,48,0,37,Permitido,,Bajo
+EVT-VIL-1135,26/10/2026 17:10,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,53,2,67,Permitido,,Medio
+EVT-TUN-1106,03/10/2026 09:00,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,81,2,90,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1136,08/10/2026 03:23,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,4,0,25,3,41,Permitido,,Alto
+EVT-VIL-1137,14/10/2026 17:53,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,0,55,4,93,Permitido,,Alto
+EVT-BUC-1088,24/10/2026 08:06,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,62,3,65,Denegado,Sin Autorización,Alto
+EVT-VIL-1138,18/10/2026 16:24,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,1,23,5,79,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1165,15/10/2026 09:20,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,114,0,53,Permitido,,Medio
+EVT-BUC-1089,22/10/2026 17:14,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,83,2,71,Permitido,,Medio
+EVT-BOG-1166,23/10/2026 07:00,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,77,1,54,Permitido,,Medio
+EVT-BOG-1167,02/10/2026 20:11,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,26,0,20,Permitido,,Bajo
+EVT-BUC-1090,31/10/2026 16:57,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,4,0,45,5,86,Denegado,Credencial Inválida,Alto
+EVT-VIL-1139,27/10/2026 06:06,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,34,3,61,Permitido,,Alto
+EVT-TUN-1107,10/10/2026 12:14,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,25,0,16,Permitido,,Bajo
+EVT-BUC-1091,02/10/2026 21:20,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,62,0,23,Permitido,,Bajo
+EVT-BUC-1092,26/10/2026 11:18,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,1,71,2,51,Permitido,,Medio
+EVT-TUN-1108,17/10/2026 07:59,Tunja,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,0,46,1,42,Permitido,,Bajo
+EVT-BOG-1168,08/10/2026 11:28,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,60,4,97,Permitido,,Alto
+EVT-BOG-1169,01/10/2026 11:24,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,101,0,53,Permitido,,Medio
+EVT-BUC-1093,09/10/2026 15:32,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,58,0,21,Permitido,,Bajo
+EVT-BUC-1094,11/10/2026 14:48,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,64,0,35,Permitido,,Bajo
+EVT-BOG-1170,22/10/2026 09:31,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,115,0,55,Permitido,,Medio
+EVT-VIL-1140,16/10/2026 07:48,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,55,0,26,Permitido,,Bajo
+EVT-VIL-1141,07/10/2026 13:34,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,1,42,4,71,Denegado,Fuera de Horario,Alto
+EVT-VIL-1142,29/10/2026 10:43,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,39,0,51,Permitido,,Bajo
+EVT-TUN-1109,10/10/2026 06:37,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,1,50,0,26,Permitido,,Bajo
+EVT-BOG-1171,23/10/2026 18:25,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,106,0,59,Denegado,Fuera de Horario,Alto
+EVT-BUC-1095,26/10/2026 14:10,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,1,1,45,0,23,Permitido,,Bajo
+EVT-TUN-1110,03/10/2026 14:34,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,51,2,57,Denegado,Sin Autorización,Medio
+EVT-VIL-1143,18/10/2026 17:07,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,1,64,1,63,Denegado,Usuario Bloqueado,Medio
+EVT-TUN-1111,25/10/2026 12:45,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,0,40,2,48,Denegado,Sin Autorización,Medio
+EVT-BOG-1172,24/10/2026 16:13,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,37,1,39,Permitido,,Bajo
+EVT-BOG-1173,13/10/2026 11:09,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,95,0,51,Denegado,Fuera de Horario,Alto
+EVT-TUN-1112,28/10/2026 05:01,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,8,1,33,Permitido,,Bajo
+EVT-BUC-1096,26/10/2026 09:45,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,98,0,40,Permitido,,Bajo
+EVT-BUC-1097,07/10/2026 11:08,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,63,3,85,Denegado,Credencial Inválida,Alto
+EVT-BOG-1174,25/10/2026 15:02,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,50,0,25,Permitido,,Bajo
+EVT-VIL-1144,04/10/2026 06:20,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,58,1,64,Permitido,,Medio
+EVT-TUN-1113,13/10/2026 06:25,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,4,1,51,0,12,Permitido,,Bajo
+EVT-VIL-1145,20/10/2026 08:07,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,105,2,77,Permitido,,Medio
+EVT-BOG-1175,01/10/2026 08:47,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,137,4,119,Denegado,Sin Autorización,Alto
+EVT-VIL-1146,08/10/2026 15:01,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,75,1,39,Permitido,,Bajo
+EVT-TUN-1114,14/10/2026 07:05,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,56,1,47,Permitido,,Bajo
+EVT-VIL-1147,16/10/2026 13:27,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,0,50,5,93,Denegado,Credencial Inválida,Alto
+EVT-TUN-1115,14/10/2026 11:52,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,36,1,50,Permitido,,Bajo
+EVT-BUC-1098,12/10/2026 12:28,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,92,0,32,Permitido,,Bajo
+EVT-VIL-1148,19/10/2026 17:25,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,65,0,35,Denegado,Sin Autorización,Medio
+EVT-VIL-1149,23/10/2026 09:24,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,3,1,74,2,64,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1176,15/10/2026 16:11,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,98,2,77,Permitido,,Medio
+EVT-BUC-1099,28/10/2026 10:04,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,82,0,28,Permitido,,Bajo
+EVT-VIL-1150,02/10/2026 09:33,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,114,0,56,Permitido,,Medio
+EVT-BOG-1177,02/10/2026 19:47,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,98,5,124,Denegado,Fuera de Horario,Alto
+EVT-VIL-1151,23/10/2026 07:36,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,1,0,90,0,46,Denegado,Fuera de Horario,Alto
+EVT-TUN-1116,31/10/2026 05:14,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,0,5,0,25,Permitido,,Bajo
+EVT-BOG-1178,22/10/2026 16:43,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,59,0,31,Permitido,,Bajo
+EVT-TUN-1117,19/10/2026 05:35,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,52,3,83,Denegado,Credencial Inválida,Alto
+EVT-BUC-1100,25/10/2026 17:14,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,38,0,29,Permitido,,Bajo
+EVT-VIL-1152,26/10/2026 10:42,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,46,1,46,Permitido,,Bajo
+EVT-BUC-1101,31/10/2026 18:47,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,73,0,50,Permitido,,Medio
+EVT-VIL-1153,30/10/2026 15:22,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,0,43,1,29,Permitido,,Bajo
+EVT-BUC-1102,29/10/2026 13:05,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,104,3,90,Permitido,,Alto
+EVT-TUN-1118,22/10/2026 19:45,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,45,0,33,Permitido,,Bajo
+EVT-BUC-1103,26/10/2026 09:49,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,0,85,1,46,Denegado,Fuera de Horario,Alto
+EVT-VIL-1154,26/10/2026 19:43,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,84,0,46,Denegado,Usuario Bloqueado,Bajo
+EVT-VIL-1155,22/10/2026 06:58,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,83,0,48,Denegado,Usuario Bloqueado,Bajo
+EVT-BOG-1179,17/10/2026 11:42,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,74,2,47,Denegado,Credencial Inválida,Medio
+EVT-BOG-1180,20/10/2026 08:44,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,114,0,50,Permitido,,Medio
+EVT-VIL-1156,10/10/2026 12:20,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,34,2,58,Denegado,Fuera de Horario,Medio
+EVT-BOG-1181,06/10/2026 06:22,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,1,0,73,0,38,Denegado,Sin Autorización,Medio
+EVT-VIL-1157,15/10/2026 17:42,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,104,0,56,Permitido,,Medio
+EVT-BOG-1182,22/10/2026 17:54,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,1,121,0,55,Permitido,,Medio
+EVT-BUC-1104,11/10/2026 19:15,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,64,1,45,Permitido,,Bajo
+EVT-BOG-1183,28/10/2026 06:46,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,68,1,41,Permitido,,Bajo
+EVT-VIL-1158,05/10/2026 13:52,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,90,2,81,Denegado,Sin Autorización,Alto
+EVT-BOG-1184,01/10/2026 11:59,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,91,0,53,Permitido,,Medio
+EVT-VIL-1159,08/10/2026 08:14,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,57,0,42,Permitido,,Bajo
+EVT-BUC-1105,21/10/2026 09:24,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,1,113,2,65,Denegado,Usuario Bloqueado,Medio
+EVT-VIL-1160,28/10/2026 10:35,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,49,3,86,Denegado,Sin Autorización,Alto
+EVT-TUN-1119,12/10/2026 14:10,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,27,0,8,Permitido,,Bajo
+EVT-BUC-1106,12/10/2026 12:50,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,64,1,54,Permitido,,Medio
+EVT-BUC-1107,05/10/2026 10:14,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,68,0,44,Permitido,,Bajo
+EVT-TUN-1120,07/10/2026 05:03,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,61,2,39,Denegado,Usuario Bloqueado,Medio
+EVT-BUC-1108,04/10/2026 05:20,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,1,7,3,65,Permitido,,Alto
+EVT-BUC-1109,06/10/2026 00:12,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,1,0,52,3,91,Permitido,,Alto
+EVT-TUN-1121,13/10/2026 19:21,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,60,2,71,Permitido,,Medio
+EVT-BOG-1185,20/10/2026 00:18,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,22,0,35,Permitido,,Bajo
+EVT-TUN-1122,30/10/2026 06:33,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,67,2,79,Permitido,,Medio
+EVT-BOG-1186,15/10/2026 08:13,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,0,110,1,59,Denegado,Usuario Bloqueado,Medio
+EVT-TUN-1123,03/10/2026 16:03,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,60,0,44,Permitido,,Bajo
+EVT-BOG-1187,23/10/2026 19:47,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,4,0,63,1,37,Permitido,,Bajo
+EVT-VIL-1161,08/10/2026 16:52,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,1,50,4,79,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1162,20/10/2026 14:51,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,81,3,97,Denegado,Sin Autorización,Alto
+EVT-VIL-1163,16/10/2026 12:45,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,55,0,33,Permitido,,Bajo
+EVT-BOG-1188,13/10/2026 05:26,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,1,41,2,62,Denegado,Sin Autorización,Medio
+EVT-VIL-1164,18/10/2026 19:28,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,67,2,82,Denegado,Fuera de Horario,Alto
+EVT-BOG-1189,28/10/2026 15:46,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,56,0,26,Permitido,,Bajo
+EVT-BOG-1190,10/10/2026 13:27,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,0,78,1,49,Permitido,,Bajo
+EVT-BUC-1110,30/10/2026 15:34,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,77,2,62,Permitido,,Medio
+EVT-VIL-1165,19/10/2026 15:07,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,0,70,1,50,Permitido,,Medio
+EVT-VIL-1166,17/10/2026 13:15,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,61,0,40,Permitido,,Bajo
+EVT-TUN-1124,24/10/2026 21:41,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,5,2,46,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1191,31/10/2026 18:35,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,56,4,96,Denegado,Credencial Inválida,Alto
+EVT-VIL-1167,19/10/2026 13:29,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,76,1,58,Permitido,,Medio
+EVT-BUC-1111,28/10/2026 14:17,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,61,2,70,Permitido,,Medio
+EVT-BUC-1112,26/10/2026 04:01,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,51,0,31,Permitido,,Bajo
+EVT-BOG-1192,23/10/2026 13:48,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,73,0,37,Permitido,,Bajo
+EVT-BOG-1193,26/10/2026 04:12,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,43,1,62,Permitido,,Medio
+EVT-BUC-1113,05/10/2026 12:03,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,65,0,46,Permitido,,Medio
+EVT-TUN-1125,26/10/2026 23:25,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,50,3,61,Denegado,Fuera de Horario,Alto
+EVT-BOG-1194,21/10/2026 12:24,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,0,77,0,35,Denegado,Usuario Bloqueado,Bajo
+EVT-BUC-1114,30/10/2026 11:29,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,78,1,52,Permitido,,Medio
+EVT-BOG-1195,23/10/2026 08:10,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,126,0,52,Permitido,,Medio
+EVT-BOG-1196,31/10/2026 06:06,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,4,0,59,4,83,Denegado,Sin Autorización,Alto
+EVT-BOG-1197,09/10/2026 15:30,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,1,57,0,25,Permitido,,Bajo
+EVT-TUN-1126,12/10/2026 07:43,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,0,61,0,50,Permitido,,Bajo
+EVT-BOG-1198,21/10/2026 06:09,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,93,0,48,Denegado,Credencial Inválida,Alto
+EVT-TUN-1127,01/10/2026 10:38,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,55,3,86,Permitido,,Alto
+EVT-BOG-1199,26/10/2026 16:12,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,0,67,0,35,Denegado,Sin Autorización,Medio
+EVT-VIL-1168,26/10/2026 15:30,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,0,47,0,29,Permitido,,Bajo
+EVT-BOG-1200,01/10/2026 04:06,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,0,64,0,25,Permitido,,Bajo
+EVT-TUN-1128,15/10/2026 10:55,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,35,2,54,Permitido,,Medio
+EVT-BOG-1201,02/10/2026 12:48,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,1,74,0,11,Permitido,,Bajo
+EVT-VIL-1169,30/10/2026 13:41,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,77,0,50,Denegado,Credencial Inválida,Alto
+EVT-BUC-1115,22/10/2026 13:41,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,109,0,62,Permitido,,Medio
+EVT-VIL-1170,16/10/2026 09:55,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,64,1,52,Permitido,,Medio
+EVT-BUC-1116,25/10/2026 12:35,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,84,2,75,Denegado,Credencial Inválida,Alto
+EVT-VIL-1171,08/10/2026 11:19,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,0,76,1,47,Permitido,,Medio
+EVT-TUN-1129,13/10/2026 17:03,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,45,4,71,Denegado,Credencial Inválida,Alto
+EVT-VIL-1172,21/10/2026 12:53,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,1,94,4,76,Denegado,Fuera de Horario,Alto
+EVT-BUC-1117,01/10/2026 10:06,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,4,1,59,0,20,Permitido,,Bajo
+EVT-BOG-1202,16/10/2026 09:53,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,1,83,2,83,Denegado,Credencial Inválida,Alto
+EVT-VIL-1173,29/10/2026 12:00,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,57,2,41,Permitido,,Medio
+EVT-BOG-1203,07/10/2026 16:43,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,98,3,97,Denegado,Fuera de Horario,Alto
+EVT-VIL-1174,31/10/2026 12:55,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,0,55,1,38,Permitido,,Bajo
+EVT-VIL-1175,05/10/2026 13:44,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,2,0,69,1,50,Permitido,,Medio
+EVT-BUC-1118,22/10/2026 15:41,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,87,0,36,Permitido,,Bajo
+EVT-BOG-1204,29/10/2026 12:46,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,107,3,84,Denegado,Sin Autorización,Alto
+EVT-TUN-1130,23/10/2026 10:58,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,85,0,44,Permitido,,Bajo
+EVT-TUN-1131,03/10/2026 17:12,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,3,0,76,0,39,Permitido,,Bajo
+EVT-TUN-1132,12/10/2026 10:54,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,38,0,32,Permitido,,Bajo
+EVT-VIL-1176,26/10/2026 11:21,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,1,26,0,8,Permitido,,Bajo
+EVT-VIL-1177,16/10/2026 22:53,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,32,1,46,Permitido,,Bajo
+EVT-TUN-1133,19/10/2026 00:20,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,49,0,38,Permitido,,Bajo
+EVT-BUC-1119,05/10/2026 07:21,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,64,0,36,Permitido,,Bajo
+EVT-BOG-1205,22/10/2026 09:27,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,1,94,4,86,Denegado,Credencial Inválida,Alto
+EVT-BOG-1206,25/10/2026 18:08,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,50,0,24,Permitido,,Bajo
+EVT-BOG-1207,29/10/2026 05:25,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,49,2,57,Permitido,,Medio
+EVT-BUC-1120,14/10/2026 00:08,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,80,0,49,Permitido,,Bajo
+EVT-BOG-1208,28/10/2026 04:14,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,87,0,28,Permitido,,Bajo
+EVT-BOG-1209,05/10/2026 05:09,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,67,2,61,Permitido,,Medio
+EVT-BUC-1121,15/10/2026 03:23,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,20,2,41,Permitido,,Medio
+EVT-VIL-1178,17/10/2026 11:57,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,1,32,0,14,Permitido,,Bajo
+EVT-VIL-1179,30/10/2026 12:56,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,49,4,78,Denegado,Fuera de Horario,Alto
+EVT-TUN-1134,14/10/2026 08:41,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,4,0,67,4,90,Denegado,Credencial Inválida,Alto
+EVT-BUC-1122,30/10/2026 09:07,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,4,0,82,5,111,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1180,20/10/2026 05:23,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,4,0,29,1,25,Permitido,,Bajo
+EVT-BOG-1210,05/10/2026 08:15,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,125,0,63,Denegado,Fuera de Horario,Alto
+EVT-BOG-1211,12/10/2026 12:48,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,98,1,69,Denegado,Credencial Inválida,Alto
+EVT-BOG-1212,16/10/2026 15:25,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,0,55,2,65,Denegado,Usuario Bloqueado,Medio
+EVT-TUN-1135,26/10/2026 00:26,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,25,0,30,Permitido,,Bajo
+EVT-BOG-1213,26/10/2026 11:36,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,56,2,68,Denegado,Credencial Inválida,Medio
+EVT-BOG-1214,16/10/2026 08:03,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,71,0,31,Permitido,,Bajo
+EVT-BOG-1215,21/10/2026 17:49,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,68,1,60,Permitido,,Medio
+EVT-BOG-1216,07/10/2026 14:23,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,93,0,48,Permitido,,Bajo
+EVT-BOG-1217,04/10/2026 12:18,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,93,2,85,Denegado,Fuera de Horario,Alto
+EVT-BUC-1123,01/10/2026 08:35,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,106,0,53,Denegado,Sin Autorización,Medio
+EVT-VIL-1181,30/10/2026 18:59,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,64,3,83,Permitido,,Alto
+EVT-BUC-1124,30/10/2026 04:38,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,75,1,44,Permitido,,Bajo
+EVT-BUC-1125,05/10/2026 06:09,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,46,2,54,Permitido,,Medio
+EVT-BOG-1218,23/10/2026 09:24,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,99,5,127,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1219,26/10/2026 06:17,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,56,1,46,Permitido,,Bajo
+EVT-BOG-1220,10/10/2026 19:18,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,54,5,97,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1182,22/10/2026 16:35,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,74,0,37,Permitido,,Medio
+EVT-BOG-1221,05/10/2026 07:09,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,121,0,64,Denegado,Sin Autorización,Medio
+EVT-VIL-1183,04/10/2026 12:32,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,82,0,45,Permitido,,Medio
+EVT-BOG-1222,02/10/2026 21:54,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,47,0,8,Denegado,Fuera de Horario,Bajo
+EVT-BUC-1126,20/10/2026 17:49,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,99,3,97,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1223,31/10/2026 13:04,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,41,0,23,Permitido,,Bajo
+EVT-BUC-1127,10/10/2026 18:46,Bucaramanga,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,1,0,61,1,53,Denegado,Sin Autorización,Medio
+EVT-BOG-1224,26/10/2026 21:48,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,45,1,43,Denegado,Usuario Bloqueado,Bajo
+EVT-BUC-1128,19/10/2026 15:34,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,63,1,43,Permitido,,Bajo
+EVT-BOG-1225,26/10/2026 05:43,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,81,1,49,Permitido,,Bajo
+EVT-VIL-1184,01/10/2026 09:33,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,75,2,80,Permitido,,Alto
+EVT-TUN-1136,24/10/2026 17:32,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,71,0,24,Permitido,,Bajo
+EVT-VIL-1185,05/10/2026 07:54,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,104,0,51,Permitido,,Medio
+EVT-BOG-1226,13/10/2026 17:20,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,65,1,55,Permitido,,Medio
+EVT-BUC-1129,04/10/2026 06:16,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,39,2,62,Denegado,Fuera de Horario,Medio
+EVT-VIL-1186,16/10/2026 04:21,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,1,16,0,14,Permitido,,Bajo
+EVT-BOG-1227,24/10/2026 09:47,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,0,86,3,99,Denegado,Fuera de Horario,Alto
+EVT-TUN-1137,16/10/2026 03:36,TUNJA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,41,0,43,Permitido,,Bajo
+EVT-BUC-1130,23/10/2026 19:14,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,73,0,30,Permitido,,Bajo
+EVT-TUN-1138,02/10/2026 17:34,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,2,1,46,0,12,Permitido,,Bajo
+EVT-BOG-1228,17/10/2026 16:27,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,0,75,1,53,Denegado,Fuera de Horario,Medio
+EVT-TUN-1139,28/10/2026 13:06,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,0,81,2,65,Denegado,Credencial Inválida,Alto
+EVT-BOG-1229,27/10/2026 07:31,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,135,0,42,Permitido,,Bajo
+EVT-TUN-1140,20/10/2026 11:10,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,58,0,42,Permitido,,Bajo
+EVT-BUC-1131,24/10/2026 12:09,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,3,1,54,2,56,Permitido,,Medio
+EVT-TUN-1141,12/10/2026 12:08,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,59,0,54,Permitido,,Medio
+EVT-BUC-1132,18/10/2026 08:13,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,86,0,36,Permitido,,Bajo
+EVT-VIL-1187,03/10/2026 11:12,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,52,1,57,Permitido,,Medio
+EVT-TUN-1142,28/10/2026 11:56,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,34,0,30,Permitido,,Bajo
+EVT-BUC-1133,01/10/2026 23:24,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,38,3,60,Denegado,Fuera de Horario,Alto
+EVT-VIL-1188,01/10/2026 18:01,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,54,0,40,Permitido,,Bajo
+EVT-BUC-1134,29/10/2026 11:34,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,4,0,63,2,67,Permitido,,Medio
+EVT-BOG-1230,19/10/2026 13:06,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,99,1,71,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1143,11/10/2026 15:20,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,0,38,3,86,Denegado,Credencial Inválida,Alto
+EVT-BUC-1135,05/10/2026 03:17,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,40,0,28,Permitido,,Bajo
+EVT-TUN-1144,12/10/2026 18:02,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,0,87,1,64,Permitido,,Medio
+EVT-VIL-1189,03/10/2026 17:41,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,45,1,37,Permitido,,Bajo
+EVT-BOG-1231,01/10/2026 10:53,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,86,1,68,Permitido,,Medio
+EVT-BOG-1232,01/10/2026 09:38,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,1,1,126,1,78,Permitido,,Medio
+EVT-BUC-1136,08/10/2026 08:40,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,108,2,63,Permitido,,Medio
+EVT-BOG-1233,10/10/2026 11:48,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,70,4,104,Denegado,Fuera de Horario,Alto
+EVT-BOG-1234,11/10/2026 04:10,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,51,0,25,Denegado,Sin Autorización,Bajo
+EVT-TUN-1145,12/10/2026 17:38,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,1,49,0,22,Permitido,,Bajo
+EVT-BOG-1235,29/10/2026 03:23,Bogotá,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,3,1,67,2,60,Permitido,,Medio
+EVT-TUN-1146,13/10/2026 08:59,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,57,0,33,Permitido,,Bajo
+EVT-TUN-1147,12/10/2026 18:45,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,40,5,98,Denegado,Usuario Bloqueado,Alto
+EVT-BUC-1137,31/10/2026 15:18,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,1,1,14,1,23,Permitido,,Bajo
+EVT-BOG-1236,14/10/2026 08:03,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,97,1,67,Permitido,,Medio
+EVT-BOG-1237,02/10/2026 07:25,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,93,0,41,Permitido,,Bajo
+EVT-VIL-1190,29/10/2026 00:37,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,1,0,41,0,42,Permitido,,Bajo
+EVT-VIL-1191,19/10/2026 14:41,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,0,66,1,42,Permitido,,Medio
+EVT-VIL-1192,18/10/2026 04:31,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,11,3,51,Denegado,Sin Autorización,Alto
+EVT-VIL-1193,03/10/2026 12:38,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,4,1,35,5,74,Denegado,Sin Autorización,Alto
+EVT-TUN-1148,23/10/2026 19:44,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,0,36,0,30,Permitido,,Bajo
+EVT-TUN-1149,17/10/2026 06:45,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,7,0,8,Permitido,,Bajo
+EVT-BOG-1238,26/10/2026 18:35,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,67,0,23,Permitido,,Bajo
+EVT-BUC-1138,08/10/2026 22:39,BUCARAMANGA,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,4,1,50,3,54,Denegado,Fuera de Horario,Alto
+EVT-BUC-1139,29/10/2026 05:36,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,0,39,0,8,Permitido,,Bajo
+EVT-BUC-1140,26/10/2026 17:32,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,0,87,0,50,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1150,10/10/2026 11:35,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,5,0,8,Permitido,,Bajo
+EVT-BOG-1239,26/10/2026 18:02,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Administrativo,2,1,83,0,42,Permitido,,Bajo
+EVT-BOG-1240,30/10/2026 12:08,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,104,5,114,Denegado,Fuera de Horario,Alto
+EVT-VIL-1194,02/10/2026 13:07,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,1,73,1,39,Permitido,,Bajo
+EVT-BOG-1241,19/10/2026 12:32,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,0,110,0,45,Denegado,Credencial Inválida,Bajo
+EVT-BUC-1141,09/10/2026 17:58,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,71,0,24,Denegado,Sin Autorización,Bajo
+EVT-BUC-1142,07/10/2026 15:05,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,1,1,50,0,36,Permitido,,Bajo
+EVT-VIL-1195,04/10/2026 12:40,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,69,0,54,Denegado,Fuera de Horario,Medio
+EVT-BOG-1242,26/10/2026 17:38,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,95,0,56,Permitido,,Medio
+EVT-BUC-1143,21/10/2026 07:03,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,2,1,108,2,93,Permitido,,Alto
+EVT-VIL-1196,18/10/2026 06:12,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,10,0,22,Permitido,,Bajo
+EVT-BOG-1243,13/10/2026 06:48,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,1,0,55,0,40,Denegado,Fuera de Horario,Bajo
+EVT-BUC-1144,11/10/2026 08:59,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,1,83,0,30,Permitido,,Bajo
+EVT-BOG-1244,29/10/2026 07:01,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,1,116,2,65,Permitido,,Medio
+EVT-VIL-1197,24/10/2026 18:59,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,0,63,1,55,Permitido,,Medio
+EVT-BOG-1245,04/10/2026 06:04,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,36,2,42,Denegado,Sin Autorización,Medio
+EVT-BUC-1145,25/10/2026 14:43,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,1,73,1,55,Denegado,Fuera de Horario,Medio
+EVT-BOG-1246,21/10/2026 07:26,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,1,94,2,65,Permitido,,Medio
+EVT-VIL-1198,29/10/2026 17:31,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,3,0,69,0,29,Permitido,,Bajo
+EVT-BOG-1247,25/10/2026 19:20,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,77,4,90,Denegado,Credencial Inválida,Alto
+EVT-BOG-1248,04/10/2026 11:07,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,44,0,55,Denegado,Usuario Bloqueado,Medio
+EVT-BOG-1249,10/10/2026 17:37,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,1,66,0,25,Permitido,,Bajo
+EVT-TUN-1151,05/10/2026 00:07,Tunja,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,1,5,2,43,Permitido,,Medio
+EVT-VIL-1199,09/10/2026 16:49,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,48,1,50,Denegado,Usuario Bloqueado,Bajo
+EVT-BUC-1146,24/10/2026 07:02,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,1,64,4,87,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1200,03/10/2026 18:53,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,0,32,1,27,Permitido,,Bajo
+EVT-BOG-1250,17/10/2026 00:43,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,2,1,38,3,55,Denegado,Usuario Bloqueado,Alto
+EVT-VIL-1201,03/10/2026 12:57,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,55,2,59,Permitido,,Medio
+EVT-BOG-1251,16/10/2026 15:02,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,4,1,101,5,84,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1252,04/10/2026 07:21,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,1,0,72,4,102,Permitido,,Alto
+EVT-BOG-1253,18/10/2026 07:05,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,58,3,72,Denegado,Sin Autorización,Alto
+EVT-VIL-1202,17/10/2026 05:01,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,4,1,18,2,43,Denegado,Usuario Bloqueado,Medio
+EVT-TUN-1152,07/10/2026 08:22,Tunja,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,2,1,84,0,29,Permitido,,Bajo
+EVT-VIL-1203,24/10/2026 12:43,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Contratista,4,0,54,0,22,Permitido,,Bajo
+EVT-TUN-1153,23/10/2026 06:01,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,4,0,71,2,62,Permitido,,Medio
+EVT-BUC-1147,30/10/2026 09:37,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,81,5,104,Denegado,Fuera de Horario,Alto
+EVT-BOG-1254,05/10/2026 00:16,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,3,1,83,2,51,Denegado,Sin Autorización,Medio
+EVT-BOG-1255,12/10/2026 16:34,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,3,0,116,4,102,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1256,17/10/2026 06:33,Bogotá,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Administrativo,3,1,60,2,65,Permitido,,Medio
+EVT-VIL-1204,23/10/2026 08:22,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,67,0,41,Permitido,,Medio
+EVT-BOG-1257,13/10/2026 01:29,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,29,0,16,Permitido,,Bajo
+EVT-TUN-1154,23/10/2026 10:51,TUNJA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,25,0,25,Permitido,,Bajo
+EVT-BOG-1258,25/10/2026 17:07,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,1,54,0,11,Permitido,,Bajo
+EVT-VIL-1205,03/10/2026 09:21,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,85,1,55,Denegado,Credencial Inválida,Medio
+EVT-BUC-1148,09/10/2026 07:43,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Visitante,1,1,113,5,128,Denegado,Credencial Inválida,Alto
+EVT-BOG-1259,30/10/2026 15:57,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,1,0,63,2,79,Permitido,,Medio
+EVT-BUC-1149,17/10/2026 16:35,BUCARAMANGA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,3,0,57,1,26,Permitido,,Bajo
+EVT-BOG-1260,17/10/2026 07:04,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,0,62,0,33,Permitido,,Bajo
+EVT-BOG-1261,30/10/2026 16:12,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,62,0,35,Denegado,Sin Autorización,Bajo
+EVT-VIL-1206,20/10/2026 19:28,VILLAVICENCIO,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,1,47,1,35,Permitido,,Bajo
+EVT-VIL-1207,16/10/2026 06:30,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,4,0,66,0,30,Permitido,,Bajo
+EVT-BUC-1150,25/10/2026 16:46,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,3,0,27,0,8,Permitido,,Bajo
+EVT-VIL-1208,22/10/2026 14:56,Villavicencio,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Estudiante,2,0,46,1,23,Permitido,,Bajo
+EVT-BUC-1151,13/10/2026 11:54,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,50,0,41,Permitido,,Bajo
+EVT-BOG-1262,27/10/2026 04:15,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,1,0,67,3,81,Denegado,Sin Autorización,Alto
+EVT-VIL-1209,19/10/2026 05:41,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Docente,4,1,48,0,14,Permitido,,Bajo
+EVT-VIL-1210,17/10/2026 17:29,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,1,42,0,26,Permitido,,Bajo
+EVT-VIL-1211,04/10/2026 22:56,Villavicencio,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,2,1,14,0,11,Permitido,,Bajo
+EVT-BUC-1152,12/10/2026 14:54,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Contratista,3,1,42,0,16,Permitido,,Bajo
+EVT-BOG-1263,29/10/2026 10:15,Bogotá,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,2,0,56,1,52,Permitido,,Medio
+EVT-BOG-1264,09/10/2026 13:11,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,1,1,120,2,72,Permitido,,Medio
+EVT-BOG-1265,19/10/2026 12:16,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Visitante,3,0,85,1,64,Permitido,,Medio
+EVT-VIL-1212,12/10/2026 09:15,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,1,0,103,2,82,Denegado,Usuario Bloqueado,Alto
+EVT-BOG-1266,09/10/2026 05:11,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,1,55,0,16,Permitido,,Bajo
+EVT-VIL-1213,07/10/2026 17:07,Villavicencio,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,90,1,51,Permitido,,Medio
+EVT-BUC-1153,28/10/2026 09:19,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,84,0,34,Permitido,,Bajo
+EVT-BOG-1267,14/10/2026 16:02,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,0,65,0,31,Permitido,,Bajo
+EVT-BOG-1268,31/10/2026 07:15,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,2,1,106,2,62,Permitido,,Medio
+EVT-BOG-1269,20/10/2026 00:29,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,0,75,2,64,Permitido,,Medio
+EVT-BOG-1270,19/10/2026 06:44,BOGOTÁ,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,3,0,64,2,54,Permitido,,Medio
+EVT-BUC-1154,26/10/2026 11:22,BUCARAMANGA,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,3,1,44,0,30,Permitido,,Bajo
+EVT-BOG-1271,15/10/2026 19:27,BOGOTÁ,Acceso Controlado,Peatonal,Biometría Facial,Terminal Biométrica,Docente,3,0,76,0,38,Permitido,,Bajo
+EVT-VIL-1214,16/10/2026 06:50,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Administrativo,4,0,41,5,103,Denegado,Usuario Bloqueado,Alto
+EVT-TUN-1155,21/10/2026 17:39,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,0,90,0,45,Denegado,Fuera de Horario,Alto
+EVT-VIL-1215,05/10/2026 12:53,VILLAVICENCIO,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Docente,2,1,92,0,39,Permitido,,Bajo
+EVT-VIL-1216,03/10/2026 17:04,VILLAVICENCIO,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Visitante,4,1,55,0,22,Permitido,,Bajo
+EVT-BUC-1155,12/10/2026 08:19,Bucaramanga,Acceso Vehicular,Vehicular,LPR Placa,Cámara LPR,Estudiante,2,0,70,0,44,Permitido,,Medio
+EVT-TUN-1156,25/10/2026 17:39,TUNJA,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,60,0,40,Permitido,,Bajo
+EVT-BUC-1156,20/10/2026 16:55,Bucaramanga,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Contratista,2,1,85,1,46,Permitido,,Bajo
+EVT-BOG-1272,27/10/2026 07:43,BOGOTÁ,Peatonal Principal,Peatonal,QR Carné,Lector Óptico,Estudiante,1,1,129,1,66,Denegado,Credencial Inválida,Medio
